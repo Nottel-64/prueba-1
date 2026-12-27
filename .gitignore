@@ -1,0 +1,16 @@
+# Godot 4+
+.godot/
+*.translation
+
+# Exportaciones / builds
+build/
+export/
+*.exe
+*.pck
+
+# C# / .NET / VS Code
+bin/
+obj/
+*.csproj.old
+.vs/
+*.user
