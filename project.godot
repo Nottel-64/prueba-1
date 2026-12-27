@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Prueba-1"
-run/main_scene="uid://dg27ntshk6c15"
+run/main_scene="uid://bs7yi8pynove2"
 config/features=PackedStringArray("4.8", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 

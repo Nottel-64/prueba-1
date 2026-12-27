@@ -13,7 +13,7 @@ script = ExtResource("1_0xm2m")
 transform = Transform3D(1, 0, 0, 0, 0.9659258, 0.25881904, 0, -0.25881904, 0.9659258, 0, 1.5, 4)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=593061454]
-transform = Transform3D(0.8660254, -0.50000006, 0, 0.35355338, 0.61237246, 0.7071068, -0.35355338, -0.61237246, 0.7071068, 0, 0.8809264, 0.2710905)
+transform = Transform3D(0.8660254, -0.5, 0, 0.35355338, 0.6123724, 0.70710677, -0.35355338, -0.6123724, 0.70710677, 0, 0, 0)
 
 [node name="Poroto" type="MeshInstance3D" parent="." unique_id=833497801]
 
